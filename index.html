@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaTech Solutions</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img
+            src="assets/image/logo.png"
+            alt="Logo NovaTech"
+            width="40"
+            class="me-2"
+          />
+          <span class="fw-bold">NovaTech</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">Tentang Kami</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Layanan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Galeri</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section text-white d-flex align-items-center">
+      <div class="container text-center">
+        <img
+          src="assets/image/logo.png"
+          alt="Logo NovaTech"
+          class="mb-3"
+          width="120"
+        />
+
+        <h1 class="display-4 fw-bold">NovaTech Solutions</h1>
+        <p class="lead">Perusahaan Teknologi Kreatif & Solusi Digital Modern</p>
+        <h4 id="greeting" class="mt-3"></h4>
+      </div>
+    </header>
+
+    <!-- Profil Singkat -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-md-12">
+            <h2 class="fw-bold mb-3">Profil Perusahaan</h2>
+            <p>
+              NovaTech Solutions adalah perusahaan yang bergerak di bidang
+              teknologi dan pengembangan solusi digital. Kami berfokus pada
+              pembuatan website, aplikasi, dan layanan digital yang inovatif dan
+              responsif.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+      <p class="mb-0">© 2026 NovaTech Solutions. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Greeting JavaScript -->
+    <script>
+      const greetingElement = document.getElementById("greeting");
+      const hour = new Date().getHours();
+      let greetingText = "";
+
+      if (hour >= 5 && hour <= 11) {
+        greetingText = "Selamat Pagi 👋";
+      } else if (hour >= 12 && hour <= 14) {
+        greetingText = "Selamat Siang 👋";
+      } else if (hour >= 15 && hour <= 17) {
+        greetingText = "Selamat Sore 👋";
+      } else {
+        greetingText = "Selamat Malam 👋";
+      }
+
+      greetingElement.textContent = greetingText;
+    </script>
+  </body>
+</html>

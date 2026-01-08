@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak | NovaTech Solutions</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img
+            src="assets/image/logo.png"
+            alt="Logo NovaTech"
+            width="40"
+            class="me-2"
+          />
+          <span class="fw-bold">NovaTech</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">Tentang Kami</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="services.html">Layanan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Galeri</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col text-center">
+            <h1 class="fw-bold">Kontak Kami</h1>
+            <p class="text-muted">
+              Hubungi kami untuk informasi dan kerja sama
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-5">
+          <!-- FORM KONTAK -->
+          <div class="col-md-7">
+            <h4 class="mb-3">Kirim Pesan</h4>
+
+            <form>
+              <!-- Nama -->
+              <div class="mb-3">
+                <label class="form-label">Nama</label>
+                <div class="input-group">
+                  <span class="input-group-text">
+                    <i class="bi bi-person"></i>
+                  </span>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Nama Lengkap"
+                  />
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <div class="input-group">
+                  <span class="input-group-text">
+                    <i class="bi bi-envelope"></i>
+                  </span>
+                  <input
+                    type="email"
+                    class="form-control"
+                    placeholder="Email"
+                  />
+                </div>
+              </div>
+
+              <!-- Pesan (TANPA ICON) -->
+              <div class="mb-3">
+                <label class="form-label">Pesan</label>
+                <textarea
+                  class="form-control"
+                  rows="4"
+                  placeholder="Tulis pesan Anda"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+            </form>
+          </div>
+
+          <!-- INFORMASI KONTAK -->
+          <div class="col-md-5">
+            <h4 class="mb-3">Informasi Kontak</h4>
+
+            <ul class="list-unstyled">
+              <li class="mb-3 d-flex align-items-start">
+                <i class="bi bi-envelope-fill me-3 fs-5 text-primary"></i>
+                <span>info@novatechsolutions.com</span>
+              </li>
+
+              <li class="mb-3 d-flex align-items-start">
+                <i class="bi bi-telephone-fill me-3 fs-5 text-primary"></i>
+                <span>+62 812-3456-7890</span>
+              </li>
+
+              <li class="mb-3 d-flex align-items-start">
+                <i class="bi bi-house-door-fill me-3 fs-5 text-primary"></i>
+                <span>
+                  Jl. Teknologi No. 10<br />
+                  Semarang, Jawa Tengah
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+      <p class="mb-0">© 2026 NovaTech Solutions. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
